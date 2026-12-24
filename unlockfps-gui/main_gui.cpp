@@ -513,7 +513,7 @@ DWORD WINAPI GameWorker(LPVOID)
     }
 
     LogA("正在搜索特征码…");
-    uintptr_t address = PatternScan_Region((uintptr_t)Copy_Text_VA, Text_Vsize, "8B 0D ?? ?? ?? ?? EB ?? 33 C0");
+    uintptr_t address = PatternScan_Region((uintptr_t)Copy_Text_VA, Text_Vsize, "8B 05 ?? ?? ?? ?? C3 CC CC CC CC CC CC CC CC CC 89 0D ?? ?? ?? ?? C3");
     if (!address) {
         LogA("特征码未找到：游戏版本可能已更新，等待解锁器更新");
         VirtualFree(_mbase_PE_buffer, 0, MEM_RELEASE);

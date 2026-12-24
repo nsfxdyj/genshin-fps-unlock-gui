@@ -1,6 +1,6 @@
 # 原神 FPS 解锁器 GUI 版 (genshin-fps-unlock-gui)
 
-基于 [xiaonian233/genshin-fps-unlock](https://github.com/xiaonian233/genshin-fps-unlock) 的 GUI 改写版。
+基于 [xiaonian233/genshin-fps-unlock](https://github.com/xiaonian233/genshin-fps-unlock) 的 GUI 改写版（当前适配上游 **7.3** 核心）。
 核心解锁逻辑与上游一致，仅重写交互层：**图形界面、Unicode 宽字符（任何系统代码页下都不乱码）、无控制台黑框、托盘驻留**。
 
 ![预览](gui-preview.png)
